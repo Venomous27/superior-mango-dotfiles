@@ -18,9 +18,13 @@ if status is-interactive
     alias r="sudo pacman -Rns"
     alias c="clear"
     alias h="helix"
-    alias journal="zeditor ~/Sync/journal && exit"
+    alias jrnl="zeditor ~/Sync/journal && exit"
     alias showkey="wshowkeys -a bottom -t 400 -m 0 -F 'monosapce bold 27'"
 end
+
+#setting helix as default editor
+set -gx EDITOR helix
+set -gx VISUAL helix
 
 fish_add_path /home/venom/.cargo/bin
 fish_add_path /home/venom/.spicetify
@@ -29,5 +33,6 @@ fish_add_path /home/venom/.spicetify
 alias on='/usr/local/bin//backlight.sh on'
 alias off='/usr/local/bin//backlight.sh off'
 
+starship init fish | source
 #thefuck --alias | source
 #ff

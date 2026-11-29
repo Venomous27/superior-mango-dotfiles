@@ -110,6 +110,7 @@ cd ~/superior-mango-dotfiles
 > I haven't included the `gtk-themes` folder in the Stow command because it contains my actual theme files like the GTK themes I downloaded from the internet. So **just back-up your existing themes first, delete your old folder, and then run Stow to link these. Then you can copy your themes into the new (symlinked) folder.**
 > For icons, just copy-paste the contents from `icons` folder into `~/.local/share/icons`
 > Pipewire not included as well. It contains Noise Removal Plugin
+> For fish shell, manually copy config from [fish-shell](fish-shell/config.fish)
 ```bash
 stow mango foot scripts wayle swayidle rofi elio nvim pywal fastfetch
 ```
