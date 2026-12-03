@@ -58,6 +58,7 @@ button-bg-color = "transparent"
 [modules.media]
 label-color = "fg-default"
 button-bg-color = "transparent"
+label-max-length = 30
 
 [[modules.custom]]
 id = "nl" #install wlsunset
@@ -120,6 +121,7 @@ icon-color = "accent"
 button-bg-color = "transparent"
 label-color = "fg-default"
 icon-color = "accent"
+label-max-length = 30
 
 [osd]
 monitor = "HDMI-A-1"

@@ -79,9 +79,8 @@ Since this is my personal setup, I'm going to list every software/dependency I u
 | `Super + Shift + 1-0` | Send Window To tag 1-0 |
 | **Scripts 📜** |
 | `Super + W` | Wallpaper Changer |
-| `Super + P` | Setup Monitor |
 | `Super + N` | Change Layout |
-| `Super + Shift + E` | Powermenu |
+| `Super + Shift + E` | Powermenu, monitor layout, and power-profiles. |
 
 ---
 
