@@ -1,0 +1,3 @@
+timeout 180 'swaylock -f -c'
+timeout 210 'systemctl suspend'
+before-sleep 'swaylock -f -c'
