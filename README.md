@@ -1,5 +1,6 @@
 <h1 align="center">【 venomous's dotfiles 】</h1>
 
+## [Join Discord Server](https://discord.gg/3SFNZ4WHTV)
 ## [Join Fluxer Server](https://fluxer.gg/NkvInTZn)
 
 # A Simple Personal setup of MangoWM 
